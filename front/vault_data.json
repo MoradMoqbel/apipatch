@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:38:54Z",
+  "updated_at": "2026-12-02T12:12:05Z",
   "radar_status": "ONLINE_HOURLY",
   "min_stars_threshold": 100,
   "cron_frequency": "Every 1 Hour (24/7 Cloud Daemon)",
